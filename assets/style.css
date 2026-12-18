@@ -83,3 +83,7 @@ footer a{color:var(--muted)}
 .timeline span{color:var(--muted);font-size:.96rem}
 @media (max-width:860px){.about{grid-template-columns:1fr;gap:28px}}
 @media (max-width:560px){body{font-size:16px}.nav ul li.hide-sm{display:none}.hero{padding:44px 0 36px}section{padding:48px 0}}
+.video-player{margin:0;max-width:960px}
+.video-player video{display:block;width:100%;height:auto;border-radius:var(--radius);box-shadow:0 12px 32px rgba(15,42,61,.18);background:#0B2131}
+.video-player figcaption{font-size:.9rem;color:var(--muted);margin-top:10px;text-align:center}
+.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{color:var(--accent-dark)}
